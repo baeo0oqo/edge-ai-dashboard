@@ -1,0 +1,29 @@
+{
+  "measurement": "Jetson module input power, VDD_IN",
+  "condition": "Idle",
+  "runs": [
+    {
+      "run": "idle_run01",
+      "samples": 762,
+      "mean_power_w": 4.006325459317585,
+      "min_power_w": 3.985,
+      "max_power_w": 4.106
+    },
+    {
+      "run": "idle_run02",
+      "samples": 762,
+      "mean_power_w": 4.012732283464567,
+      "min_power_w": 3.985,
+      "max_power_w": 4.106
+    },
+    {
+      "run": "idle_run03",
+      "samples": 762,
+      "mean_power_w": 4.023070866141732,
+      "min_power_w": 3.985,
+      "max_power_w": 4.106
+    }
+  ],
+  "mean_power_w": 4.014042869641295,
+  "sample_std_w": 0.008449283373252433
+}

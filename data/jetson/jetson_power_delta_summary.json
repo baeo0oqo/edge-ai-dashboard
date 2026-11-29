@@ -1,0 +1,168 @@
+{
+  "power_scope": "Jetson module input power, VDD_IN",
+  "idle_reference_w": 4.014042869641295,
+  "idle_reference_sample_std_w": 0.008449283373252433,
+  "notes": [
+    "같은 3회 Idle 평균을 모든 Batch 실행에서 차감했습니다.",
+    "증가 전력은 GPU 단독 전력이 아닙니다.",
+    "에너지는 수집 표본 평균 전력과 전체 평가시간으로 계산한 추정치입니다.",
+    "증가 전력의 실행 간 표준편차는 Idle 기준값의 불확실성을 포함하지 않습니다.",
+    "Hailo 시스템 입력 전력과 측정 범위가 다릅니다."
+  ],
+  "conditions": {
+    "batch_1": {
+      "runs": 3,
+      "duration_s": {
+        "mean": 24.27168932166656,
+        "sample_std": 1.6305989205548914
+      },
+      "e2e_fps": {
+        "mean": 41.31998222841628,
+        "sample_std": 2.673071485264342
+      },
+      "mean_module_power_w": {
+        "mean": 5.771830237862496,
+        "sample_std": 0.060600090057919956
+      },
+      "idle_subtracted_power_w": {
+        "mean": 1.7577873682212013,
+        "sample_std": 0.060600090057919956
+      },
+      "fps_per_module_w": {
+        "mean": 7.156175069494389,
+        "sample_std": 0.39039314572498873
+      },
+      "estimated_module_energy_mj_per_image": {
+        "mean": 140.02625579021486,
+        "sample_std": 7.885942820241002
+      },
+      "estimated_incremental_energy_mj_per_image": {
+        "mean": 42.59865433443043,
+        "sample_std": 1.3415652928778883
+      }
+    },
+    "batch_8": {
+      "runs": 3,
+      "duration_s": {
+        "mean": 21.51304614033332,
+        "sample_std": 0.06749315614938088
+      },
+      "e2e_fps": {
+        "mean": 46.48372667295082,
+        "sample_std": 0.1457191866986189
+      },
+      "mean_module_power_w": {
+        "mean": 6.079594883930584,
+        "sample_std": 0.00795740518649406
+      },
+      "idle_subtracted_power_w": {
+        "mean": 2.065552014289289,
+        "sample_std": 0.00795740518649406
+      },
+      "fps_per_module_w": {
+        "mean": 7.6458546112738635,
+        "sample_std": 0.01919201151334634
+      },
+      "estimated_module_energy_mj_per_image": {
+        "mean": 130.7903769272959,
+        "sample_std": 0.32877271903848204
+      },
+      "estimated_incremental_energy_mj_per_image": {
+        "mean": 44.43608746342677,
+        "sample_std": 0.13504179989300888
+      }
+    }
+  },
+  "runs": [
+    {
+      "batch": 1,
+      "run": "01",
+      "power_samples": 248,
+      "num_images": 1000,
+      "duration_s": 26.153051110999854,
+      "e2e_fps": 38.23645645610368,
+      "idle_reference_w": 4.014042869641295,
+      "mean_module_power_w": 5.702096774193548,
+      "idle_subtracted_power_w": 1.6880539045522536,
+      "fps_per_module_w": 6.7056835354239475,
+      "estimated_module_energy_j": 149.12722837535128,
+      "estimated_module_energy_mj_per_image": 149.12722837535128,
+      "estimated_incremental_energy_mj_per_image": 44.14776004387796
+    },
+    {
+      "batch": 1,
+      "run": "02",
+      "power_samples": 222,
+      "num_images": 1000,
+      "duration_s": 23.395902208999814,
+      "e2e_fps": 42.742527775454846,
+      "idle_reference_w": 4.014042869641295,
+      "mean_module_power_w": 5.801666666666667,
+      "idle_subtracted_power_w": 1.7876237970253719,
+      "fps_per_module_w": 7.367284304875871,
+      "estimated_module_energy_j": 135.73522598254726,
+      "estimated_module_energy_mj_per_image": 135.73522598254726,
+      "estimated_incremental_energy_mj_per_image": 41.82307154168653
+    },
+    {
+      "batch": 1,
+      "run": "03",
+      "power_samples": 220,
+      "num_images": 1000,
+      "duration_s": 23.266114645000016,
+      "e2e_fps": 42.98096245369031,
+      "idle_reference_w": 4.014042869641295,
+      "mean_module_power_w": 5.811727272727273,
+      "idle_subtracted_power_w": 1.7976844030859782,
+      "fps_per_module_w": 7.39555736818335,
+      "estimated_module_energy_j": 135.216313012746,
+      "estimated_module_energy_mj_per_image": 135.216313012746,
+      "estimated_incremental_energy_mj_per_image": 41.82513141772679
+    },
+    {
+      "batch": 8,
+      "run": "01",
+      "power_samples": 203,
+      "num_images": 1000,
+      "duration_s": 21.501337036999985,
+      "e2e_fps": 46.508735632541246,
+      "idle_reference_w": 4.014042869641295,
+      "mean_module_power_w": 6.0734778325123155,
+      "idle_subtracted_power_w": 2.0594349628710207,
+      "fps_per_module_w": 7.6576776791005,
+      "estimated_module_energy_j": 130.58789386359544,
+      "estimated_module_energy_mj_per_image": 130.58789386359544,
+      "estimated_incremental_energy_mj_per_image": 44.28060524247137
+    },
+    {
+      "batch": 8,
+      "run": "02",
+      "power_samples": 204,
+      "num_images": 1000,
+      "duration_s": 21.585627739000074,
+      "e2e_fps": 46.32712155010618,
+      "idle_reference_w": 4.014042869641295,
+      "mean_module_power_w": 6.07671568627451,
+      "idle_subtracted_power_w": 2.0626728166332153,
+      "fps_per_module_w": 7.623710560417585,
+      "estimated_module_energy_j": 131.16972267966395,
+      "estimated_module_energy_mj_per_image": 131.16972267966395,
+      "estimated_incremental_energy_mj_per_image": 44.524087567199345
+    },
+    {
+      "batch": 8,
+      "run": "03",
+      "power_samples": 203,
+      "num_images": 1000,
+      "duration_s": 21.452173644999903,
+      "e2e_fps": 46.615322836205046,
+      "idle_reference_w": 4.014042869641295,
+      "mean_module_power_w": 6.088591133004926,
+      "idle_subtracted_power_w": 2.0745482633636314,
+      "fps_per_module_w": 7.656175594303505,
+      "estimated_module_energy_j": 130.61351423862837,
+      "estimated_module_energy_mj_per_image": 130.61351423862837,
+      "estimated_incremental_energy_mj_per_image": 44.50356958060961
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "engine": "/home/car/we-meet/yolov8n_test/yolov8n_int8_minmax_b8.engine",
+  "precision": "INT8 MinMax PTQ (FP32 I/O)",
+  "tensorrt_version": "10.3.0",
+  "python_version": "3.10.12",
+  "num_images": 1000,
+  "num_batches": 125,
+  "batch_size": 8,
+  "execution": "synchronous sequential batches",
+  "warmup_batches_excluded": 5,
+  "warmup_image_equivalent": 40,
+  "total_wall_seconds": 21.501337036999985,
+  "throughput_fps": 46.508735632541246,
+  "ai_processing_throughput_fps": 208.7133498610167,
+  "timed_end_to_end_throughput_fps": 46.53114143802171,
+  "batch_latency_ms": {
+    "preprocess": {
+      "mean": 102.47625461601456,
+      "median_p50": 101.65307000011126,
+      "p90": 108.82505780004976,
+      "p95": 111.635061799916,
+      "p99": 116.03602568013231,
+      "min": 92.84800499995072,
+      "max": 123.7188340001012
+    },
+    "ai_processing_including_h2d_d2h_sync": {
+      "mean": 38.33008288797646,
+      "median_p50": 38.12312600007317,
+      "p90": 38.19715999998152,
+      "p95": 40.894969400051195,
+      "p99": 41.22007991983992,
+      "min": 37.5758190000397,
+      "max": 41.7631339998934
+    },
+    "postprocess_cpu_nms": {
+      "mean": 31.02232348000325,
+      "median_p50": 30.698563999976614,
+      "p90": 34.25563800005875,
+      "p95": 35.21972980006467,
+      "p99": 36.00851148008587,
+      "min": 26.122846000134814,
+      "max": 36.89654999993763
+    },
+    "end_to_end": {
+      "mean": 171.9278692240077,
+      "median_p50": 170.59274099983668,
+      "p90": 179.54989520012532,
+      "p95": 183.37527300000147,
+      "p99": 186.3084473199524,
+      "min": 160.521633000144,
+      "max": 196.26141499998084
+    }
+  },
+  "amortized_cost_ms_per_image": {
+    "preprocess": {
+      "mean": 12.80953182700182,
+      "median_p50": 12.706633750013907,
+      "p90": 13.60313222500622,
+      "p95": 13.9543827249895,
+      "p99": 14.504503210016539,
+      "min": 11.60600062499384,
+      "max": 15.46485425001265
+    },
+    "ai_processing_including_h2d_d2h_sync": {
+      "mean": 4.791260360997057,
+      "median_p50": 4.765390750009146,
+      "p90": 4.77464499999769,
+      "p95": 5.111871175006399,
+      "p99": 5.15250998997999,
+      "min": 4.696977375004963,
+      "max": 5.220391749986675
+    },
+    "postprocess_cpu_nms": {
+      "mean": 3.8777904350004064,
+      "median_p50": 3.8373204999970767,
+      "p90": 4.281954750007344,
+      "p95": 4.402466225008084,
+      "p99": 4.501063935010734,
+      "min": 3.2653557500168517,
+      "max": 4.612068749992204
+    },
+    "end_to_end": {
+      "mean": 21.490983653000963,
+      "median_p50": 21.324092624979585,
+      "p90": 22.443736900015665,
+      "p95": 22.921909125000184,
+      "p99": 23.28855591499405,
+      "min": 20.065204125018,
+      "max": 24.532676874997605
+    }
+  },
+  "conditions": {
+    "input_shape": [
+      8,
+      3,
+      640,
+      640
+    ],
+    "output_shape": [
+      8,
+      84,
+      8400
+    ],
+    "color": "RGB",
+    "letterbox": "centered",
+    "padding_value": 114,
+    "normalization": "/255",
+    "score_threshold": 0.2,
+    "iou_threshold": 0.7,
+    "nms": "class-wise CPU, outside engine",
+    "max_proposals_per_class": 100
+  },
+  "notes": [
+    "AI Processing includes H2D, TensorRT execution, D2H, and CUDA stream synchronization.",
+    "CPU NMS is excluded from AI Processing and included in postprocess and end-to-end.",
+    "Amortized per-image cost is batch latency divided by 8; it is not single-request latency.",
+    "Warmup batches are excluded from all reported metrics and telemetry starts after warmup."
+  ]
+}

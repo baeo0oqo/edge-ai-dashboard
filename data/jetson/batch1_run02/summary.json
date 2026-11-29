@@ -1,0 +1,73 @@
+{
+  "engine": "/home/car/we-meet/models/yolov8n_int8_minmax.engine",
+  "precision": "INT8 MinMax PTQ (FP16 fallback for unsupported layers)",
+  "tensorrt_version": "10.3.0",
+  "python_version": "3.10.12",
+  "num_images": 1000,
+  "batch_size": 1,
+  "execution": "synchronous sequential",
+  "warmup_runs_excluded": 30,
+  "telemetry_interval_ms": 100,
+  "telemetry_scope": "after warmup through final image postprocess",
+  "total_wall_seconds": 23.395902208999814,
+  "throughput_fps": 42.742527775454846,
+  "latency_ms": {
+    "preprocess": {
+      "mean": 12.15800973500427,
+      "median_p50": 11.75218050013882,
+      "p90": 14.874719099975666,
+      "p95": 16.23872935010695,
+      "p99": 19.149833460028272,
+      "min": 8.006369999975504,
+      "max": 23.099716999922748
+    },
+    "inference_call_including_h2d_d2h_sync": {
+      "mean": 6.819842634994302,
+      "median_p50": 6.808761499996763,
+      "p90": 6.876398100052938,
+      "p95": 6.89902399994935,
+      "p99": 7.268219389945898,
+      "min": 6.6970860000310495,
+      "max": 7.886852999945404
+    },
+    "postprocess": {
+      "mean": 4.329406684999412,
+      "median_p50": 4.1228144999649885,
+      "p90": 5.470189299899175,
+      "p95": 6.065905050058973,
+      "p99": 7.208569970011921,
+      "min": 2.7719200002138678,
+      "max": 9.024927999917054
+    },
+    "end_to_end": {
+      "mean": 23.376382812005886,
+      "median_p50": 23.030099000038717,
+      "p90": 26.435113900038232,
+      "p95": 27.804353950148194,
+      "p99": 30.95170125000095,
+      "min": 18.258418999948844,
+      "max": 35.451422000051025
+    }
+  },
+  "conditions": {
+    "input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "color": "RGB",
+    "letterbox": "centered",
+    "padding_value": 114,
+    "normalization": "/255",
+    "score_threshold": 0.2,
+    "iou_threshold": 0.7,
+    "nms": "class-wise",
+    "max_proposals_per_class": 100
+  },
+  "notes": [
+    "Inference-call timing includes H2D, TensorRT execution, D2H, and synchronization.",
+    "End-to-end timing includes image decode, preprocessing, inference call, and postprocessing.",
+    "Engine loading and warmup calls are excluded from metrics and telemetry."
+  ]
+}
