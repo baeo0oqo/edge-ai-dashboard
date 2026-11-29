@@ -1,0 +1,8 @@
+1. Stop old Streamlit with Ctrl+C.
+2. Extract this ZIP.
+3. Open the NEW ai_hardware_dashboard folder (do not run the old copy).
+4. PowerShell:
+   cd "C:\Users\배정서\Downloads\edge_ai_dashboard_FINAL_readable\ai_hardware_dashboard"
+   python -m pip install -r requirements.txt
+   python -m streamlit run app.py
+5. Check title: Edge AI 하드웨어 비교 분석 · FINAL
